@@ -1,0 +1,41 @@
+@import "tailwindcss";
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+scroll-behavior:smooth;
+}
+
+body{
+
+font-family:Arial,sans-serif;
+
+background:linear-gradient(
+135deg,
+#020617,
+#0f172a,
+#1e293b
+);
+
+color:white;
+
+overflow-x:hidden;
+
+}
+
+section{
+padding:60px 10%;
+}
+
+.glass{
+
+background:rgba(255,255,255,0.05);
+
+backdrop-filter:blur(10px);
+
+border:1px solid rgba(255,255,255,0.1);
+
+border-radius:20px;
+
+}
